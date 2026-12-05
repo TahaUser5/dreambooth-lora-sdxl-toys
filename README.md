@@ -134,7 +134,7 @@ Evaluation here is **qualitative** (side-by-side generations with fixed seeds). 
 
 ---
 
-## ⚠️ Failure Cases (Honest Limitations)
+## ⚠️ Failure Cases 
 
 Each subject was pushed with three prompts that ask for something the 4–5 training photos can't teach: an unusual pose, an extreme close-up of internals, and a complex action.
 
